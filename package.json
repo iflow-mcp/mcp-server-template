@@ -1,7 +1,10 @@
 {
-  "name": "send-email",
+  "name": "@iflow-mcp/mcp-server-template",
   "version": "1.0.0",
   "main": "index.js",
+  "bin": {
+    "mcp-server-template": "build/index.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
